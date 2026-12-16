@@ -1,14 +1,26 @@
 import { useNavigate } from "react-router";
+import "./Topbar.css";
 
 function Topbar() {
   const navigate = useNavigate();
 
   return (
     <nav className="topbar">
-      <button onClick={() => navigate("/Hero")}>Home</button>
-      <button onClick={() => navigate("/About")}>About</button>
-      <button onClick={() => navigate("/Projects")}>Projects</button>
-      <button onClick={() => navigate("/Contact")}>Contact</button>
+      <button className="nav-btn" onClick={() => navigate("/Hero")}>
+        Home
+      </button>
+
+      <button className="nav-btn" onClick={() => navigate("/About")}>
+        About
+      </button>
+
+      <button className="nav-btn" onClick={() => navigate("/Projects")}>
+        Projects
+      </button>
+
+      <button className="nav-btn" onClick={() => navigate("/Contact")}>
+        Contact
+      </button>
     </nav>
   );
 }

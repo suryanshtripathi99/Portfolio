@@ -1,4 +1,5 @@
 import { Navigate, useNavigate } from "react-router"
+import "./About.css"
 
 function About() {
   return (
