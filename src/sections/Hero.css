@@ -1,0 +1,45 @@
+.hero{
+    color: #cbd5e1;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+    justify-content: center;
+    margin-left: 20px;
+}
+
+.p{
+    color: #cbd5e1;
+    font-size: 38px;
+}
+.p2{
+    color: #cbd5e1;
+    font-size: 20px;
+    max-width: 600px;
+    line-height: 1.5;
+
+}
+.right-side{
+    position: absolute;
+    top: 50%;
+    right: 0;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-right: 20px;
+    .tele{
+        width: 400px;
+        height: auto;
+    }
+}
+.hero h1{
+    color: #cbd5e1;
+    font-size: 48px;
+    margin-bottom: 20px;
+    align-self: center;
+}
+.hero p2{
+    margin-top: 20px;
+}
