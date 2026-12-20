@@ -1,18 +1,36 @@
+
 .grid-gradient-bg {
-  position: relative;
-  min-height: 100vh;
-  width: 100%;
-  /* Do color ka smooth gradient */
-  background-color: #0f172a;
-  background-image:
-    /* Vertical grid lines */
-    linear-gradient(to right, rgba(255, 255, 255, 0.12) 1px, transparent 1px),
-    /* Horizontal grid lines */
-    linear-gradient(to bottom, rgba(255, 255, 255, 0.12) 1px, transparent 1px),
-    /* Two-color gradient layer */
-    linear-gradient(135deg, #1e1b4b 0%, #0f766e 100%);
-  background-size:
-    40px 40px,
-    40px 40px,
-    100% 100%;
+    position: relative;
+    isolation: isolate;
+    min-height: 100vh;
+    width: 100%;
+
+    background: linear-gradient(
+        135deg,
+        #1e1b4b,
+        #0f766e
+    );
+}
+
+.grid-gradient-bg::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba(255, 255, 255, 0.12) 2px,
+            transparent 2px
+        ),
+        linear-gradient(
+            180deg,
+            rgba(255, 255, 255, 0.12) 2px,
+            transparent 2px
+        );
+
+    background-size: 48px 48px;
+    background-position: 0 0;
 }

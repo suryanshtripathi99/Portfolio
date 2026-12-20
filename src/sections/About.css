@@ -1,0 +1,65 @@
+.about {
+  color: #cbd5e1;
+  width: 100%;
+  max-width: min(1440px, 92vw);
+  margin-inline: auto;
+  /* Upar se chipka na rahe */
+  padding-block: clamp(2rem, 8vh, 8rem);
+  padding-inline: clamp(1.25rem, 3vw, 4rem);
+  box-sizing: border-box;
+}
+
+.about-section {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(280px, 1fr);
+  gap: clamp(1.25rem, 2.5vw, 4rem);
+  align-items: start;
+  overflow-x: auto;
+  scroll-snap-type: x proximity;
+  padding-bottom: 1rem;
+}
+
+.about-section p {
+  margin: 0;
+  max-width: 60ch;
+  /* Laptop ~18-20px, 4K ~36-48px */
+  font-size: clamp(1rem, 1.25vw, 3rem);
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+  scroll-snap-align: start;
+}
+
+@media (max-width: 768px) {
+  .about {
+    padding-block: 2rem;
+  }
+
+  .about-section {
+    grid-auto-flow: row;
+    grid-template-columns: 1fr;
+    overflow-x: visible;
+    scroll-snap-type: none;
+  }
+
+  .about-section p {
+    max-width: 100%;
+  }
+}
+
+/* 4K / TV simulation (3840px+ at 100% zoom) */
+@media (min-width: 2560px) {
+  .about {
+    max-width: min(3200px, 88vw);
+    padding-block: clamp(6rem, 14vh, 16rem);
+  }
+
+  .about-section {
+    gap: clamp(3rem, 3.5vw, 6rem);
+  }
+
+  .about-section p {
+    font-size: clamp(2rem, 1.35vw, 3.5rem);
+    line-height: 1.75;
+  }
+}
