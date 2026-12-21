@@ -1,0 +1,113 @@
+.contact {
+    width: 100%;
+    box-sizing: border-box;
+    color: #cbd5e1;
+    text-align: center;
+}
+
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+    width: 100%;
+    max-width: 400px;
+    margin: 30px auto 0;
+    box-sizing: border-box;
+}
+
+/* Common Styling for both <a> and <button> */
+.contact-btn {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    width: 100%;
+    min-height: 46px;
+    padding: 12px 20px;
+
+    color: #fff;
+    text-decoration: none;
+    background: rgba(255, 255, 255, 0.06);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: 12px;
+
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+    white-space: nowrap;
+    box-sizing: border-box;
+
+    transition:
+        color 0.3s ease,
+        background 0.3s ease,
+        border-color 0.3s ease,
+        box-shadow 0.3s ease,
+        transform 0.2s ease;
+}
+
+.contact-btn svg {
+    display: block;
+    flex-shrink: 0;
+}
+
+/* Hover Glow */
+.contact-btn:hover {
+    color: #fff;
+    transform: translateY(-2px);
+    background: rgba(20, 184, 166, 0.15);
+    border-color: rgba(45, 212, 191, 0.5);
+    box-shadow: 0 0 15px rgba(45, 212, 191, 0.25);
+    text-shadow: 0 0 12px rgba(203, 213, 225, 0.6);
+}
+
+/* Click */
+.contact-btn:active {
+    transform: scale(0.98);
+}
+
+/* Focus */
+.contact-btn:focus-visible {
+    outline: 2px solid #cbd5e1;
+    outline-offset: 3px;
+}
+
+/* Hover Reveal Logic (Email & Location) */
+.contact-btn .hover-text {
+    display: none;
+}
+
+.contact-btn:hover .default-text {
+    display: none;
+}
+
+.contact-btn:hover .hover-text {
+    display: inline;
+    color: #2dd4bf;
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+    .contact-info {
+        max-width: 100%;
+        gap: 10px;
+    }
+
+    .contact-btn {
+        padding: 11px 16px;
+        font-size: 14px;
+    }
+}
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+    .contact-btn {
+        transition: none;
+    }
+}

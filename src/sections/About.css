@@ -63,3 +63,22 @@
     line-height: 1.75;
   }
 }
+.about-section {
+    color: #cbd5e1;
+    animation: breathingGlow 3s ease-in-out infinite;
+}
+
+@keyframes breathingGlow {
+    0%, 100% {
+        text-shadow:
+            0 0 3px rgba(203, 213, 225, 0.3),
+            0 0 8px rgba(203, 213, 225, 0.2);
+    }
+
+    50% {
+        text-shadow:
+            0 0 8px rgba(203, 213, 225, 0.7),
+            0 0 20px rgba(203, 213, 225, 0.5),
+            0 0 35px rgba(203, 213, 225, 0.3);
+    }
+}

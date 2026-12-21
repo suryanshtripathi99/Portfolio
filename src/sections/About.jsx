@@ -7,6 +7,7 @@ export function AboutSection() {
       {aboutme.paragraphs.map((text, index) => (
         <p key={index}>{text}</p>
       ))}
+      
     </section>
   );
 }
@@ -14,7 +15,7 @@ export function AboutSection() {
 function About() {
   return (
     <section className="about">
-      <p>Here is something about me.</p>
+      
       <AboutSection />
     </section>
   );
